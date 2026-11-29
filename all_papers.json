@@ -1,5 +1,25 @@
 [
   {
+    "title": "CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation",
+    "authors": "J Lu, H Shi, Y Guan, J Xia, B Wu, Y Chen, Z Xiong",
+    "year": "2026",
+    "citations": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:xtRiw3GOFMkC",
+    "is_first_author": false,
+    "venue": {
+      "shortcut": "PR",
+      "full_name": "Pattern Recognition",
+      "type": "journal",
+      "ccf": null,
+      "sci": "Q1",
+      "impact_factor": 8.0
+    },
+    "is_high_cited": false,
+    "is_recent": true,
+    "is_qualified": true,
+    "should_include": false
+  },
+  {
     "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
     "authors": "AJ Yang, A Huang, B Dan, C Mu, C Yang, C Shi, F Chang, H Li, H Tao, ...",
     "year": "2026",
@@ -95,7 +115,7 @@
     "title": "VLA-Trace: Diagnosing Vision-Language-Action Models through Representation and Behavior Tracing",
     "authors": "H Shi, X Ren, Y Zhang, Q Zhang, J Hu, H Shan, H Dong, J Lu, Y Chen, ...",
     "year": "2026",
-    "citations": 20,
+    "citations": 21,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:rO6llkc54NcC",
     "is_first_author": false,
     "venue": {
@@ -331,26 +351,6 @@
     "should_include": true
   },
   {
-    "title": "MAIN-VLA: Modeling abstraction of intention and environment for vision-language-action models",
-    "authors": "Z Zhou, L Du, Z Sun, X Zhou, R Ye, Q Chen, Y Chen, L Qiu",
-    "year": "2026",
-    "citations": 8,
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:RYcK_YlVTxYC",
-    "is_first_author": false,
-    "venue": {
-      "shortcut": "PR",
-      "full_name": "Pattern Recognition",
-      "type": "journal",
-      "ccf": null,
-      "sci": "Q1",
-      "impact_factor": 8.0
-    },
-    "is_high_cited": false,
-    "is_recent": true,
-    "is_qualified": true,
-    "should_include": false
-  },
-  {
     "title": "EMPOWER: Evolutionary Medical Prompt Optimization With Reinforcement Learning",
     "authors": "Y Chen, Y He, J Yang, D Zhang, Z Yuan, MA Khan, J Baili, L Yee",
     "year": "2026",
@@ -440,7 +440,7 @@
     "title": "Does DINOv3 Set a New Medical Vision Standard?",
     "authors": "C Liu, Y Chen, H Shi, J Lu, B Jian, J Pan, L Cai, J Wang, Y Zhang, J Li, ...",
     "year": "2025",
-    "citations": 62,
+    "citations": 63,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:HDshCWvjkbEC",
     "is_first_author": true,
     "venue": null,
@@ -646,7 +646,7 @@
     "title": "TokenUnify: Scaling Up Autoregressive Pretraining for Neuron Segmentation",
     "authors": "Y Chen, H Shi, X Liu, T Shi, R Zhang, D Liu, Z Xiong, F Wu",
     "year": "2025",
-    "citations": 40,
+    "citations": 42,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:blknAaTinKkC",
     "is_first_author": true,
     "venue": {
@@ -706,7 +706,7 @@
     "title": "Bimcv-r: A landmark dataset for 3d ct text-image retrieval",
     "authors": "Y Chen, C Liu, X Liu, R Arcucci, Z Xiong",
     "year": "2024",
-    "citations": 77,
+    "citations": 78,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:mVmsd5A6BfQC",
     "is_first_author": true,
     "venue": {
@@ -799,7 +799,7 @@
     "title": "Cross-Dimension Affinity Distillation for 3D EM Neuron Segmentation",
     "authors": "X Liu, M Cai, Y Chen, Y Zhang, T Shi, R Zhang, X Chen, Z Xiong",
     "year": "2024",
-    "citations": 17,
+    "citations": 19,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:hqOjcs7Dif8C",
     "is_first_author": false,
     "venue": {
@@ -819,7 +819,7 @@
     "title": "Self-supervised neuron segmentation with multi-agent reinforcement learning",
     "authors": "Y Chen, W Huang, S Zhou, Q Chen, Z Xiong",
     "year": "2023",
-    "citations": 66,
+    "citations": 67,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:QIV2ME_5wuYC",
     "is_first_author": true,
     "venue": {
@@ -872,6 +872,26 @@
     "is_high_cited": false,
     "is_recent": false,
     "is_qualified": null,
+    "should_include": false
+  },
+  {
+    "title": "3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds",
+    "authors": "Z Zhou, L Du, Z Sun, X Zhou, R Ye, Q Chen, Y Chen, L Qiu",
+    "year": "",
+    "citations": 8,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:CHSYGLWDkRkC",
+    "is_first_author": false,
+    "venue": {
+      "shortcut": "PR",
+      "full_name": "Pattern Recognition",
+      "type": "journal",
+      "ccf": null,
+      "sci": "Q1",
+      "impact_factor": 8.0
+    },
+    "is_high_cited": false,
+    "is_recent": false,
+    "is_qualified": true,
     "should_include": false
   },
   {
