@@ -14,7 +14,7 @@ This branch contains automatically updated Google Scholar statistics.
 - `all_papers.json`: All papers with details
 - `auto_publications.md`: Auto-generated publication list
 
-**Last updated:** 2026-12-01 16:49:53 UTC
+**Last updated:** 2026-12-02 06:02:52 UTC
 
 ## Usage
 
