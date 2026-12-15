@@ -155,7 +155,7 @@
     "title": "Pelican-VLA 0.5: Attending Before Acting Benefits Generalization",
     "authors": "Z Ding, W Liu, Y Xu, J Hu, Y Chen, Y Zhang, Y Dai, J Tang, X Ju",
     "year": "2026",
-    "citations": 3,
+    "citations": 4,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:cFHS6HbyZ2cC",
     "is_first_author": false,
     "venue": {
@@ -188,7 +188,7 @@
     "title": "Current World Models Lack a Persistent State Core",
     "authors": "J Lu, D Zhu, H Shi, L Cai, G Tang, Y Chen, J Cao, D Tang, Y Zhang, Y Dai, ...",
     "year": "2026",
-    "citations": 24,
+    "citations": 25,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:zA6iFVUQeVQC",
     "is_first_author": false,
     "venue": {
@@ -460,7 +460,7 @@
     "title": "Does DINOv3 Set a New Medical Vision Standard?",
     "authors": "C Liu, Y Chen, H Shi, J Lu, B Jian, J Pan, L Cai, J Wang, Y Zhang, J Li, ...",
     "year": "2025",
-    "citations": 65,
+    "citations": 66,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:HDshCWvjkbEC",
     "is_first_author": true,
     "venue": null,
@@ -626,7 +626,7 @@
     "title": "CoC-VLA: Delving into Adversarial Domain Transfer for Explainable Autonomous Driving via Chain-of-Causality Visual-Language-Action Model",
     "authors": "D Zhang, F Shen, R Zhao, Y Chen, P Zhi, C Li, R Zhou, Q Zhou",
     "year": "2025",
-    "citations": 6,
+    "citations": 7,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:BqipwSGYUEgC",
     "is_first_author": false,
     "venue": {
@@ -726,7 +726,7 @@
     "title": "Bimcv-r: A landmark dataset for 3d ct text-image retrieval",
     "authors": "Y Chen, C Liu, X Liu, R Arcucci, Z Xiong",
     "year": "2024",
-    "citations": 81,
+    "citations": 83,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:mVmsd5A6BfQC",
     "is_first_author": true,
     "venue": {

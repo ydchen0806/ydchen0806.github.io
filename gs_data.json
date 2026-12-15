@@ -1,7 +1,7 @@
 {
   "name": "Yinda Chen",
-  "citedby": 920,
-  "citedby5y": 920,
+  "citedby": 926,
+  "citedby5y": 926,
   "hindex": 17,
   "hindex5y": 17,
   "i10index": 21,
@@ -28,14 +28,14 @@
     },
     {
       "year": 2025,
-      "citations": 318
+      "citations": 317
     },
     {
       "year": 2026,
-      "citations": 417
+      "citations": 423
     }
   ],
-  "updated": "2026-12-14 15:01:06.355612",
+  "updated": "2026-12-15 10:15:00.154026",
   "source": "serpapi",
   "publications": {},
   "first_author_papers": [
@@ -51,7 +51,7 @@
       "title": "Bimcv-r: A landmark dataset for 3d ct text-image retrieval",
       "authors": "Y Chen, C Liu, X Liu, R Arcucci, Z Xiong",
       "year": "2024",
-      "citations": 81,
+      "citations": 83,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&citation_for_view=hCvlj5cAAAAJ:mVmsd5A6BfQC",
       "citation_id": "hCvlj5cAAAAJ:mVmsd5A6BfQC"
     },
