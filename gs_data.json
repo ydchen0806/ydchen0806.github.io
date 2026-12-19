@@ -1,7 +1,7 @@
 {
   "name": "Yinda Chen",
-  "citedby": 926,
-  "citedby5y": 926,
+  "citedby": 928,
+  "citedby5y": 928,
   "hindex": 17,
   "hindex5y": 17,
   "i10index": 21,
@@ -32,10 +32,10 @@
     },
     {
       "year": 2026,
-      "citations": 423
+      "citations": 425
     }
   ],
-  "updated": "2026-12-18 06:00:17.010550",
+  "updated": "2026-12-19 05:49:22.095189",
   "source": "serpapi",
   "publications": {},
   "first_author_papers": [
@@ -131,7 +131,7 @@
       "title": "Learned Image Coding With Generative Reference of Conditional Latents",
       "authors": "S Wu*, Y Chen*, W Chen, D Liu, KC Ho, Z He",
       "year": "2026",
-      "citations": 0,
+      "citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&citation_for_view=hCvlj5cAAAAJ:EUQCXRtRnyEC",
       "citation_id": "hCvlj5cAAAAJ:EUQCXRtRnyEC"
     },
