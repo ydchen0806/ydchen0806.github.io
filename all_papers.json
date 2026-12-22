@@ -1,5 +1,25 @@
 [
   {
+    "title": "RoboQuiz 1.0: Towards General Physical Agents",
+    "authors": "X Wei, W Ouyang, B Zhang, H Jiang, J Wu, Z Wang, Z Song, Y Ding, ...",
+    "year": "2026",
+    "citations": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:1sJd4Hv_s6UC",
+    "is_first_author": false,
+    "venue": {
+      "shortcut": "PR",
+      "full_name": "Pattern Recognition",
+      "type": "journal",
+      "ccf": null,
+      "sci": "Q1",
+      "impact_factor": 8.0
+    },
+    "is_high_cited": false,
+    "is_recent": true,
+    "is_qualified": true,
+    "should_include": false
+  },
+  {
     "title": "CaT-Movie: Balancing Global Planning and Local Rendering for Long Multi-Shot Video Generation",
     "authors": "J Lu, H Shi, Y Guan, J Xia, B Wu, Y Chen, Z Xiong",
     "year": "2026",
@@ -892,6 +912,26 @@
     "is_high_cited": false,
     "is_recent": false,
     "is_qualified": null,
+    "should_include": false
+  },
+  {
+    "title": "Bridging Simulation and Reality: Geometry and Decision Alignment for Autonomous Driving",
+    "authors": "D Zhang, Z Yuan, C Li, H Nie, Y Chen, R Zhou, P Zhi, Q Zhou",
+    "year": "",
+    "citations": 0,
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:P5F9QuxV20EC",
+    "is_first_author": false,
+    "venue": {
+      "shortcut": "PR",
+      "full_name": "Pattern Recognition",
+      "type": "journal",
+      "ccf": null,
+      "sci": "Q1",
+      "impact_factor": 8.0
+    },
+    "is_high_cited": false,
+    "is_recent": false,
+    "is_qualified": true,
     "should_include": false
   },
   {
