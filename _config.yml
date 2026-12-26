@@ -68,6 +68,7 @@ include:
   - index.html
   - 404.html
   - robots.txt
+  - f7f552ac86d3428881336b2f0387dba5.txt
   - google48e4fc87005fac9e.html
 exclude:
   - "*"
