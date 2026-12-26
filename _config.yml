@@ -123,6 +123,10 @@ kramdown:
 
 # Defaults
 defaults:
+  - scope:
+      path: "docs"
+    values:
+      sitemap: false
   # _pages
   - scope:
       path: ""
