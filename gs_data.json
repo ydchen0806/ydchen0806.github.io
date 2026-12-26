@@ -1,11 +1,11 @@
 {
   "name": "Yinda Chen",
-  "citedby": 941,
-  "citedby5y": 941,
+  "citedby": 944,
+  "citedby5y": 944,
   "hindex": 17,
   "hindex5y": 17,
-  "i10index": 21,
-  "i10index5y": 21,
+  "i10index": 22,
+  "i10index5y": 22,
   "affiliation": "University of Science and Technology of China",
   "interests": [
     "Computational Neuroscience",
@@ -32,10 +32,10 @@
     },
     {
       "year": 2026,
-      "citations": 437
+      "citations": 440
     }
   ],
-  "updated": "2026-12-25 07:12:16.717008",
+  "updated": "2026-12-26 06:48:43.845948",
   "source": "serpapi",
   "publications": {},
   "first_author_papers": [
@@ -51,7 +51,7 @@
       "title": "Bimcv-r: A landmark dataset for 3d ct text-image retrieval",
       "authors": "Y Chen, C Liu, X Liu, R Arcucci, Z Xiong",
       "year": "2024",
-      "citations": 83,
+      "citations": 84,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&citation_for_view=hCvlj5cAAAAJ:mVmsd5A6BfQC",
       "citation_id": "hCvlj5cAAAAJ:mVmsd5A6BfQC"
     },
