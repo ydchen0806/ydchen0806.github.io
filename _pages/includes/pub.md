@@ -9,7 +9,7 @@ For a complete list of publications, please visit my [Google Scholar profile](ht
 </div>
 </details>
 
-<p class="report-shortcuts" id="ubiquant-reports"><strong>Ubiquant technical reports:</strong> <span><a href="#sail-report">SAIL</a> · <a href="#iquest-q1-report">IQuest-Q1</a></span></p>
+<p class="report-shortcuts" id="technical-reports"><strong>Technical reports</strong> <span><a href="#sail-report">SAIL</a> · <a href="#iquest-q1-report">IQuest-Q1</a></span></p>
 
 **Note:** * denotes equal contribution. Journal and conference papers shown here are first- or co-first-authored; technical-report roles are stated individually.
 
@@ -302,12 +302,12 @@ Self-supervised pretraining that encourages multiscale consistency in volumetric
 <div class='paper-box-text' markdown="1">
 
 [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949)  <span class="research-tags"><span class="research-tag">Agentic Models</span><span class="research-tag">Tool Use</span></span> \\
-Ubiquant (九坤投资) · October 2026 \\
+Technical report · October 2026 \\
 **Yinda Chen**, co-author
 
 [**Report**](https://arxiv.org/abs/2610.30949) | [**Project**](https://iquestlab.github.io/) | [**Code**](https://github.com/IQuestLab/IQuest-Q1) [![](https://img.shields.io/github/stars/IQuestLab/IQuest-Q1?style=social&label=Code+Stars&cacheSeconds=3600)](https://github.com/IQuestLab/IQuest-Q1) | [**Models**](https://huggingface.co/IQuestLab/IQuest-Q1)
 
-A foundation model for command-line interaction, coding, and multi-step tool use. Contributed during my research internship at Ubiquant (九坤投资).
+A foundation model for command-line interaction, coding, and multi-step tool use.
 
 </div>
 </div>
@@ -322,7 +322,7 @@ A foundation model for command-line interaction, coding, and multi-step tool use
 <div class='paper-box-text' markdown="1">
 
 [SAIL: Scientific Agentic Intelligence via a Science-Aware Loop](https://arxiv.org/abs/2610.11451)  <span class="research-tags"><span class="research-tag">Scientific Agents</span><span class="research-tag">Agentic Models</span></span> \\
-Ubiquant (九坤投资) · October 2026 \\
+Technical report · October 2026 \\
 SAIL Model Team · **Yinda Chen**, core contributor
 
 [**Report**](https://arxiv.org/abs/2610.11451)

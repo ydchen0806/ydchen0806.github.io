@@ -139,7 +139,7 @@
 
 <div class="hobby-card">
   <div class="hobby-title">🎮 <a href="/docs/王者荣耀.png">Gaming</a></div>
-  <div class="hobby-desc">I play Honor of Kings and contributed to Lingbao during my internship at Tencent IEG.</div>
+  <div class="hobby-desc">I play Honor of Kings.</div>
 </div>
 
 </div>

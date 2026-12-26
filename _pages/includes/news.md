@@ -75,7 +75,7 @@
 
 <li class="news-item">
   <span class="news-date">2026.10</span>
-  <span class="news-text">📄 <a href="https://arxiv.org/abs/2610.11451"><strong title="SAIL: Scientific Agentic Intelligence via a Science-Aware Loop">SAIL</strong></a> (core contributor) and <a href="https://arxiv.org/abs/2610.30949"><strong title="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">IQuest-Q1</strong></a> (co-author): technical reports from my research internship at <strong>Ubiquant (九坤投资)</strong>.</span>
+  <span class="news-text">📄 Released technical reports on <a href="https://arxiv.org/abs/2610.11451"><strong title="SAIL: Scientific Agentic Intelligence via a Science-Aware Loop">SAIL</strong></a> (core contributor) and <a href="https://arxiv.org/abs/2610.30949"><strong title="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">IQuest-Q1</strong></a> (co-author).</span>
 </li>
 
 <li class="news-item">
@@ -111,11 +111,6 @@
   <span class="news-text">📄 One <a href="https://ieeexplore.ieee.org/document/11557391">paper</a> was accepted by <strong>TCSVT</strong> (IEEE Transactions on Circuits and Systems for Video Technology).</span>
 </li>
 -->
-
-<li class="news-item">
-  <span class="news-date">2026.05</span>
-  <span class="news-text">📈 Joined <strong>Ubiquant Investment (九坤投资)</strong> as a research intern, working on <strong>quantitative research</strong> and <strong>large language model foundation training</strong>.</span>
-</li>
 
 <li class="news-item">
   <span class="news-date">2026.05</span>
@@ -159,11 +154,6 @@
 -->
 
 <li class="news-item">
-  <span class="news-date">2025.12</span>
-  <span class="news-text">💼 Joined <a href="https://www.x-humanoid.com/">Beijing Innovation Center of Humanoid Robotics (X-Humanoid)</a> as a core member, focusing on <strong>embodied intelligence world models</strong> for humanoid robots.</span>
-</li>
-
-<li class="news-item">
   <span class="news-date">2025.11</span>
   <span class="news-text">🎉 My advisor Prof. Feng Wu (吴枫) was elected as an <a href="https://www.cae.cn/cae/html/main/col1/2025-11/21/20251121085534713797145_1.html"><strong>Academician of the Chinese Academy of Engineering</strong></a> (CAE).</span>
 </li>
@@ -184,11 +174,6 @@
   <span class="news-text">📄 One <a href="https://ieeexplore.ieee.org/document/11205280">paper</a> was accepted by <strong>JBHI</strong> (IEEE Journal of Biomedical and Health Informatics).</span>
 </li>
 -->
-
-<li class="news-item">
-  <span class="news-date">2025.08</span>
-  <span class="news-text">💼 Started as Qingyun intern at <strong>Tencent IEG</strong>, working on game video scene understanding.</span>
-</li>
 
 <li class="news-item">
   <span class="news-date">2025.06</span>
