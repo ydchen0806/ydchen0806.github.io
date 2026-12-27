@@ -148,7 +148,7 @@
     "title": "VLA-Trace: Diagnosing Vision-Language-Action Models through Representation and Behavior Tracing",
     "authors": "H Shi, X Ren, Y Zhang, Q Zhang, J Hu, H Shan, H Dong, J Lu, Y Chen, ...",
     "year": "2026",
-    "citations": 28,
+    "citations": 29,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:rO6llkc54NcC",
     "is_first_author": false,
     "venue": {
@@ -221,7 +221,7 @@
     "title": "Current World Models Lack a Persistent State Core",
     "authors": "J Lu, D Zhu, H Shi, L Cai, G Tang, Y Chen, J Cao, D Tang, Y Zhang, Y Dai, ...",
     "year": "2026",
-    "citations": 29,
+    "citations": 30,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:zA6iFVUQeVQC",
     "is_first_author": false,
     "venue": {
@@ -480,7 +480,7 @@
     "title": "Does DINOv3 Set a New Medical Vision Standard?",
     "authors": "C Liu, Y Chen, H Shi, J Lu, B Jian, J Pan, L Cai, J Wang, Y Zhang, J Li, ...",
     "year": "2025",
-    "citations": 70,
+    "citations": 71,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:HDshCWvjkbEC",
     "is_first_author": true,
     "venue": null,
@@ -666,7 +666,7 @@
     "title": "GTGM: Generative Text-Guided 3D Vision-Language Pretraining for Medical Image Segmentation",
     "authors": "Y Chen, C Liu, W Huang, X Liu, H Shi, S Cheng, R Arcucci, Z Xiong",
     "year": "2025",
-    "citations": 140,
+    "citations": 141,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:NMxIlDl6LWMC",
     "is_first_author": true,
     "venue": {
@@ -766,7 +766,7 @@
     "title": "Joint EM Image Denoising and Segmentation with Instance-Aware Interaction",
     "authors": "Z Wang, J Li, Y Chen, J Shou, S Deng, W Huang, Z Xiong",
     "year": "2024",
-    "citations": 5,
+    "citations": 6,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:Zph67rFs4hoC",
     "is_first_author": false,
     "venue": {
