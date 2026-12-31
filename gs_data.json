@@ -1,7 +1,7 @@
 {
   "name": "Yinda Chen",
-  "citedby": 950,
-  "citedby5y": 950,
+  "citedby": 952,
+  "citedby5y": 952,
   "hindex": 17,
   "hindex5y": 17,
   "i10index": 22,
@@ -24,18 +24,18 @@
     },
     {
       "year": 2024,
-      "citations": 160
+      "citations": 161
     },
     {
       "year": 2025,
-      "citations": 316
+      "citations": 318
     },
     {
       "year": 2026,
-      "citations": 446
+      "citations": 445
     }
   ],
-  "updated": "2026-12-30 07:28:51.328530",
+  "updated": "2026-12-31 01:09:47.117214",
   "source": "serpapi",
   "publications": {},
   "first_author_papers": [
