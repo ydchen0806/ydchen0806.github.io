@@ -82,7 +82,7 @@
     "title": "SAIL: Scientific Agentic Intelligence via a Science-Aware Loop",
     "authors": "SM Team, B Sun, B Dai, C Liu, C Liu, D Li, H Piao, M Chen, X Wang, ...",
     "year": "2026",
-    "citations": 1,
+    "citations": 2,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:b0M2c_1WBrUC",
     "is_first_author": false,
     "venue": null,
@@ -148,7 +148,7 @@
     "title": "VLA-Trace: Diagnosing Vision-Language-Action Models through Representation and Behavior Tracing",
     "authors": "H Shi, X Ren, Y Zhang, Q Zhang, J Hu, H Shan, H Dong, J Lu, Y Chen, ...",
     "year": "2026",
-    "citations": 30,
+    "citations": 31,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:rO6llkc54NcC",
     "is_first_author": false,
     "venue": {
@@ -221,7 +221,7 @@
     "title": "Current World Models Lack a Persistent State Core",
     "authors": "J Lu, D Zhu, H Shi, L Cai, G Tang, Y Chen, J Cao, D Tang, Y Zhang, Y Dai, ...",
     "year": "2026",
-    "citations": 31,
+    "citations": 33,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:zA6iFVUQeVQC",
     "is_first_author": false,
     "venue": {
@@ -839,7 +839,7 @@
     "title": "Cross-Dimension Affinity Distillation for 3D EM Neuron Segmentation",
     "authors": "X Liu, M Cai, Y Chen, Y Zhang, T Shi, R Zhang, X Chen, Z Xiong",
     "year": "2024",
-    "citations": 19,
+    "citations": 20,
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=hCvlj5cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCvlj5cAAAAJ:hqOjcs7Dif8C",
     "is_first_author": false,
     "venue": {
@@ -871,7 +871,7 @@
       "impact_factor": null
     },
     "is_high_cited": true,
-    "is_recent": true,
+    "is_recent": false,
     "is_qualified": true,
     "should_include": true
   },

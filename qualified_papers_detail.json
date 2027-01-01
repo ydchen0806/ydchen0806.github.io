@@ -328,7 +328,7 @@
       "impact_factor": null
     },
     "is_high_cited": true,
-    "is_recent": true,
+    "is_recent": false,
     "is_qualified": true,
     "should_include": true
   }
